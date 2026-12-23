@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dashing-tarsier-2943a2.netlify.app/sitemap.xml
